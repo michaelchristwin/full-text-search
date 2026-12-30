@@ -1,16 +1,18 @@
 body {
-  width: 100%;
+  width: 100vw;
+  height: 100vh;
   overflow-x: hidden;
-  height: auto;
+  overflow-y: hidden;
   background-color: #0b0b0b;
   color: white;
-
-  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .search {
-  width: 350px;
-  height: 30px;
+  width: 400px;
+  height: 40px;
   border-radius: 20px;
   border-color: black;
   border: 0.5px;

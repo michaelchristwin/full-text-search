@@ -9,6 +9,7 @@ app.use(logger());
 app.use("/static/*", serveStatic({ root: "./" }));
 app.use("/favicon.ico", serveStatic({ path: "./favicon.ico" }));
 app.get("/", serveStatic({ path: "./static/index.html" }));
+app.get("/search", serveStatic({ path: "./static/search/index.html" }));
 const querySchema = z.object({ query: z.string().nonempty() });
 const dataSchema = z.array(
   z.object({ name: z.string().nonempty(), rank: z.float64().positive() }),
