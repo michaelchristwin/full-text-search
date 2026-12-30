@@ -1,0 +1,23 @@
+body {
+  width: 100%;
+  overflow-x: hidden;
+  height: auto;
+  background-color: #0b0b0b;
+  color: white;
+
+  padding: 20px;
+}
+
+.search {
+  width: 350px;
+  height: 30px;
+  border-radius: 20px;
+  border-color: black;
+  border: 0.5px;
+  padding-left: 10px;
+}
+
+.form {
+  width: fit-content;
+  height: fit-content;
+}
